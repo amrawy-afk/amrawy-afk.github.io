@@ -4,9 +4,17 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#070708" />
-  <meta name="description" content="ASHPANE — Independent psychological and stealth-horror game studio." />
-  <title>ASHPANE</title>
+  <meta name="description" content="ASHPANE is an independent studio creating psychological and stealth-horror games." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ashpane.me/" />
+  <meta property="og:title" content="ASHPANE — Independent Horror Studio" />
+  <meta property="og:description" content="Small, quiet, unsettling games built by hand." />
+  <meta property="og:site_name" content="ASHPANE" />
+  <meta name="twitter:card" content="summary" />
+  <title>ASHPANE — Independent Horror Studio</title>
 
+  <link rel="canonical" href="https://ashpane.me/" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,300;0,400;0,500;1,400&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
@@ -18,7 +26,7 @@
       --border: #1e1e22;
       --border-strong: #323238;
       --text: #e6e3dc;
-      --muted: #7d7a74;
+      --muted: #a6a39d;
       --accent: #a62626;
       --accent-dim: rgba(166, 38, 38, 0.16);
       --mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
@@ -70,6 +78,12 @@
     a {
       color: inherit;
       text-decoration: none;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid var(--text);
+      outline-offset: 4px;
     }
 
     .wrap {
@@ -217,7 +231,7 @@
 
     .section-code {
       font-size: 11px;
-      color: #4a4945;
+      color: var(--muted);
       letter-spacing: 0.12em;
     }
 
@@ -291,7 +305,7 @@
       flex-wrap: wrap;
       gap: 8px 18px;
       font-size: 11px;
-      color: #66645f;
+      color: var(--muted);
       letter-spacing: 0.08em;
       text-transform: uppercase;
       margin-bottom: 24px;
@@ -410,7 +424,7 @@
       padding: 32px 0 48px;
       font-size: 11px;
       letter-spacing: 0.12em;
-      color: #56544f;
+      color: var(--muted);
       text-transform: uppercase;
       display: flex;
       justify-content: space-between;
@@ -433,6 +447,21 @@
 
       .nav {
         gap: 14px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
       }
     }
   </style>
@@ -492,8 +521,7 @@
             <span>GENRE: PSYCHOLOGICAL HORROR</span>
             <span>PLATFORM: PC / ITCH.IO</span>
           </div>
-          <!-- عدّل الرابط ده لرابط لعبة NOT A PASSENGER على itch.io -->
-          <a class="btn" href="https://itch.io" target="_blank" rel="noopener noreferrer">
+          <a class="btn" href="https://ashpane.itch.io/not-a-passenger" target="_blank" rel="noopener noreferrer">
             PLAY ON ITCH.IO ↗
           </a>
         </article>
@@ -504,7 +532,7 @@
             <span class="work-id">FILE 02 // [REDACTED]</span>
             <span class="badge">IN DEVELOPMENT</span>
           </div>
-          <h3 class="work-name">UNTITLED — PROJECT 02</h3>
+          <h3 class="work-name">PROJECT 02 — UNTITLED</h3>
           <p class="work-desc">
             A handmade 2D silhouette stealth-horror. Two figures moving through the dark, staying out of the light, and listening to every sound that shouldn't be there.
           </p>
@@ -513,7 +541,7 @@
             <span>GENRE: STEALTH-HORROR</span>
             <span>ENGINE: GODOT 4</span>
           </div>
-          <button class="btn btn-ghost" id="toggleLog" type="button" aria-expanded="false">
+          <button class="btn btn-ghost" id="toggleLog" type="button" aria-expanded="false" aria-controls="secretLog">
             [ READ DEV NOTE ]
           </button>
 
@@ -550,8 +578,7 @@
       </div>
 
       <div class="links-list">
-        <!-- عدّل الروابط دي لحساباتك الحقيقية -->
-        <a class="link-row" href="https://itch.io" target="_blank" rel="noopener noreferrer">
+        <a class="link-row" href="https://ashpane.itch.io/" target="_blank" rel="noopener noreferrer">
           <span>itch.io</span>
           <span>GAMES &amp; BUILDS ↗</span>
         </a>
@@ -559,7 +586,7 @@
           <span>GitHub</span>
           <span>AMRAWY-AFK ↗</span>
         </a>
-        <a class="link-row" href="mailto:contact@ashpane.me">
+        <a class="link-row" href="mailto:ashpanestudio@gmail.com">
           <span>Contact</span>
           <span>SEND TRANSMISSION ↗</span>
         </a>
